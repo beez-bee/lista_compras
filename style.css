@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  text-align: center;
+  background-color: #affcfc;
+}
+
+h1 {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+#container {
+  margin: 5rem auto;
+  width: 300px;
+  height: 380px;
+  border-radius: 20px;
+  background-color: #cae95bc0;
+}
+
+#item {
+  padding: 5px;
+  border: none;
+  border-end-end-radius: 10px;
+}
+
+#add_item {
+  width: 30%;
+  padding: 5px;
+  border: none;
+  font-size: 9pt;
+  text-transform: uppercase;
+  background-color: #88c8ff;
+  border-top-left-radius: 10px;
+}
+
+#list {
+  margin: 1rem auto;
+  padding: 10px;
+  width: 200px;
+  height: 170px;
+  text-align: start;
+  background-color: aliceblue;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  cursor: pointer;
+}
+
+.checked {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.clear_btn {
+  padding: 15px;
+  border: none;
+  text-transform: uppercase;
+  border-radius: 20px;
+}
